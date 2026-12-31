@@ -1,0 +1,7 @@
+# 仅跟踪本指南的文档。播放列表、备份和设备日志应存放在仓库外。
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/adb.md
+!/docs/playlist.md
